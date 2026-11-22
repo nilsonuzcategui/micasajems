@@ -6,10 +6,12 @@ import Layout from "../../layouts/Layout.astro";
 
 // Importa tus imágenes aquí
 import fotoAranza from "../../assets/images/jovenes/Aranza.jpg";
+import fotoCristian from "../../assets/images/jovenes/Cristian.jpg";
 import fotoEnio from "../../assets/images/jovenes/Enio.jpg";
 import fotoErika from "../../assets/images/jovenes/Erika.jpg";
 import fotoJonas from "../../assets/images/jovenes/Jonas.jpg";
 import fotoJonathan from "../../assets/images/jovenes/Jonathan.jpg";
+import fotoMariannys from "../../assets/images/jovenes/Mariannys.jpg";
 import fotoNicol from "../../assets/images/jovenes/Nicol.jpg";
 import fotoReyber from "../../assets/images/jovenes/Reyber.jpg";
 import fotoReynaldo from "../../assets/images/jovenes/Reynaldo.jpg";
@@ -18,8 +20,6 @@ import fotoSamuel from "../../assets/images/jovenes/Samuel.jpg";
 import fotoSariel from "../../assets/images/jovenes/Sariel.jpg";
 import fotoVictoria from "../../assets/images/jovenes/Victoria.jpg";
 import fotoYsmael from "../../assets/images/jovenes/Ysmael.jpg";
-import fotoCristian from "../../assets/images/jovenes/Cristian.jpg";
-import fotoMariannys from "../../assets/images/jovenes/Mariannys.jpg";
 
 import galeria1 from "../../assets/images/jovenes1.png";
 import galeria10 from "../../assets/images/jovenes10.png";
@@ -96,6 +96,7 @@ const ranking: Joven[] = [
       { motivo: "Asistencia Doctrina", puntos: 10, fecha: "Domingo 04 Oct." },
       { motivo: "Asistencia Servicio", puntos: 10, fecha: "Domingo 04 Oct." },
       { motivo: "Traer amigo", puntos: 10, fecha: "Domingo 04 Oct." },
+      { motivo: "Servicio Dominical", puntos: 10, fecha: "Sábado 18 Oct." },
     ],
   },
   {
@@ -106,6 +107,9 @@ const ranking: Joven[] = [
       { motivo: "Culto de oración", puntos: 10, fecha: "Domingo 13 Sept." },
       { motivo: "Asistencia Servicio", puntos: 10, fecha: "Domingo 04 Oct." },
       { motivo: "Asistencia Doctrina", puntos: 10, fecha: "Domingo 04 Oct." },
+      { motivo: "Doctrina", puntos: 10, fecha: "Sábado 18 Oct." },
+      { motivo: "Servicio Dominical", puntos: 10, fecha: "Sábado 18 Oct." },
+      { motivo: "Participación", puntos: 10, fecha: "Sábado 31 Oct." },
     ],
   },
   {
@@ -131,6 +135,7 @@ const ranking: Joven[] = [
       { motivo: "Participación", puntos: 10, fecha: "Sábado 03 Oct." },
       { motivo: "Asistencia Doctrina", puntos: 10, fecha: "Domingo 04 Oct." },
       { motivo: "Asistencia Servicio", puntos: 10, fecha: "Domingo 04 Oct." },
+      { motivo: "Servicio Dominical", puntos: 10, fecha: "Sábado 18 Oct." },
     ],
   },
   {
@@ -138,6 +143,8 @@ const ranking: Joven[] = [
     puntos: [
       { motivo: "Asistencia", puntos: 20, fecha: "Domingo 13 Sept." },
       { motivo: "Ganador", puntos: 25, fecha: "Domingo 13 Sept." },
+      { motivo: "Participación Cafe Juvenil", puntos: 10, fecha: "Sábado 17 Oct." },
+      { motivo: "Participación", puntos: 10, fecha: "Sábado 31 Oct." },
     ],
   },
   {
@@ -170,6 +177,9 @@ const ranking: Joven[] = [
       { motivo: "Participación", puntos: 10, fecha: "Sábado 03 Oct." },
       { motivo: "Asistencia Doctrina", puntos: 10, fecha: "Domingo 04 Oct." },
       { motivo: "Asistencia Servicio", puntos: 10, fecha: "Domingo 04 Oct." },
+      { motivo: "Doctrina", puntos: 10, fecha: "Sábado 18 Oct." },
+      { motivo: "Participación", puntos: 10, fecha: "Sábado 31 Oct." },
+      { motivo: "Servicio Dominical", puntos: 10, fecha: "Sábado 18 Oct." },
     ],
   },
   {
@@ -180,6 +190,8 @@ const ranking: Joven[] = [
       { motivo: "Culto de oración", puntos: 10, fecha: "Domingo 13 Sept." },
       { motivo: "Asistencia Servicio", puntos: 10, fecha: "Domingo 04 Oct." },
       { motivo: "Asistencia Doctrina", puntos: 10, fecha: "Domingo 04 Oct." },
+      { motivo: "Doctrina", puntos: 10, fecha: "Sábado 18 Oct." },
+      { motivo: "Servicio Dominical", puntos: 10, fecha: "Sábado 18 Oct." },
     ],
   },
   {
@@ -187,8 +199,10 @@ const ranking: Joven[] = [
     puntos: [
       { motivo: "Asistencia", puntos: 20, fecha: "Domingo 13 Sept." },
       { motivo: "Participación", puntos: 5, fecha: "Domingo 13 Sept." },
-      { motivo: "Asistencia Servicio", puntos: 10, fecha: "Domingo 04 Oct." },
       { motivo: "Asistencia Doctrina", puntos: 10, fecha: "Domingo 04 Oct." },
+      { motivo: "Asistencia Servicio", puntos: 10, fecha: "Domingo 04 Oct." },
+      { motivo: "Doctrina", puntos: 10, fecha: "Sábado 18 Oct." },
+      { motivo: "Servicio Dominical", puntos: 10, fecha: "Sábado 18 Oct." },
     ],
   },
   {
@@ -196,6 +210,8 @@ const ranking: Joven[] = [
     puntos: [
       { motivo: "Asistencia", puntos: 30, fecha: "Domingo 13 Sept." },
       { motivo: "Asistencia Servicio", puntos: 10, fecha: "Domingo 04 Oct." },
+      { motivo: "Participación Cafe Juvenil", puntos: 10, fecha: "Sábado 17 Oct." },
+      { motivo: "Servicio Dominical", puntos: 10, fecha: "Sábado 18 Oct." },
     ],
   },
   {
@@ -204,6 +220,8 @@ const ranking: Joven[] = [
       { motivo: "Asistencia", puntos: 30, fecha: "Domingo 13 Sept." },
       { motivo: "Ganador", puntos: 25, fecha: "Domingo 13 Sept." },
       { motivo: "Asistencia Servicio", puntos: 10, fecha: "Domingo 04 Oct." },
+      { motivo: "Participación Cafe Juvenil", puntos: 10, fecha: "Sábado 17 Oct." },
+      { motivo: "Servicio Dominical", puntos: 10, fecha: "Sábado 18 Oct." },
     ],
   },
   {
@@ -211,6 +229,7 @@ const ranking: Joven[] = [
     puntos: [
       { motivo: "Asistencia Dominical", puntos: 10, fecha: "Domingo 13 Sept." },
       { motivo: "Asistencia Servicio", puntos: 10, fecha: "Domingo 04 Oct." },
+      { motivo: "Participación", puntos: 10, fecha: "Sábado 31 Oct." },
     ],
   },
   {
@@ -225,6 +244,10 @@ const ranking: Joven[] = [
       { motivo: "Ganador", puntos: 25, fecha: "Domingo 13 Sept." },
       { motivo: "Apoyo Mantenimiento", puntos: 10, fecha: "Domingo 13 Sept." },
       { motivo: "Asistencia Servicio", puntos: 10, fecha: "Domingo 04 Oct." },
+      { motivo: "Participación Cafe Juvenil", puntos: 10, fecha: "Sábado 17 Oct." },
+      { motivo: "Doctrina", puntos: 10, fecha: "Sábado 18 Oct." },
+      { motivo: "Servicio Dominical", puntos: 10, fecha: "Sábado 18 Oct." },
+      { motivo: "Participación", puntos: 10, fecha: "Sábado 31 Oct." },
     ],
   },
   {
@@ -241,6 +264,8 @@ const ranking: Joven[] = [
       { motivo: "Participación", puntos: 5, fecha: "Domingo 13 Sept." },
       { motivo: "Culto de oración", puntos: 10, fecha: "Domingo 13 Sept." },
       { motivo: "Asistencia Servicio", puntos: 10, fecha: "Domingo 04 Oct." },
+      { motivo: "Servicio Dominical", puntos: 10, fecha: "Sábado 18 Oct." },
+      { motivo: "Participación", puntos: 10, fecha: "Sábado 31 Oct." },
     ],
   },
   {
@@ -260,6 +285,8 @@ const ranking: Joven[] = [
       { motivo: "Culto de oración", puntos: 10, fecha: "Domingo 13 Sept." },
       { motivo: "Asistencia Servicio", puntos: 10, fecha: "Domingo 04 Oct." },
       { motivo: "Asistencia Doctrina", puntos: 10, fecha: "Domingo 04 Oct." },
+      { motivo: "Doctrina", puntos: 10, fecha: "Sábado 18 Oct." },
+      { motivo: "Servicio Dominical", puntos: 10, fecha: "Sábado 18 Oct." },
     ],
   },
   {
@@ -284,6 +311,7 @@ const ranking: Joven[] = [
       { motivo: "Participación", puntos: 10, fecha: "Sábado 03 Oct." },
       { motivo: "Asistencia Doctrina", puntos: 10, fecha: "Domingo 04 Oct." },
       { motivo: "Asistencia Servicio", puntos: 10, fecha: "Domingo 04 Oct." },
+      { motivo: "Servicio Dominical", puntos: 10, fecha: "Sábado 18 Oct." },
     ],
   },
   // -------- Nuevos --------
@@ -294,11 +322,33 @@ const ranking: Joven[] = [
       { motivo: "Participación", puntos: 10, fecha: "Sábado 03 Oct." },
       { motivo: "Asistencia Doctrina", puntos: 10, fecha: "Domingo 04 Oct." },
       { motivo: "Asistencia Servicio", puntos: 10, fecha: "Domingo 04 Oct." },
+      { motivo: "Servicio Dominical", puntos: 10, fecha: "Sábado 18 Oct." },
     ],
   },
   {
     nombre: "Ali",
     puntos: [{ motivo: "Asistencia Servicio", puntos: 10, fecha: "Domingo 04 Oct." }],
+  },
+  {
+    nombre: "LuisFer",
+    puntos: [
+      { motivo: "Participación Cafe Juvenil", puntos: 10, fecha: "Sábado 17 Oct." },
+      { motivo: "Participación", puntos: 10, fecha: "Sábado 31 Oct." },
+    ],
+  },
+  {
+    nombre: "Nelanny",
+    puntos: [
+      { motivo: "Participación Cafe Juvenil", puntos: 10, fecha: "Sábado 17 Oct." },
+      { motivo: "Participación", puntos: 10, fecha: "Sábado 31 Oct." },
+    ],
+  },
+  {
+    nombre: "Adrivet",
+    puntos: [
+      { motivo: "Participación Cafe Juvenil", puntos: 10, fecha: "Sábado 17 Oct." },
+      { motivo: "Participación", puntos: 10, fecha: "Sábado 31 Oct." },
+    ],
   },
 ];
 
@@ -309,22 +359,19 @@ ranking.sort((a, b) => sumarPuntos(b.puntos) - sumarPuntos(a.puntos) || a.nombre
   <Header />
 
   <section class="relative pt-32 pb-20 overflow-hidden bg-[#0c121e]">
-    <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-purple-600/10 rounded-full blur-[120px] animate-pulse">
-    </div>
+    <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-purple-600/10 rounded-full blur-[120px] animate-pulse"></div>
     <div class="absolute bottom-0 left-0 w-[500px] h-[500px] bg-[#D4AF37]/5 rounded-full blur-[120px]"></div>
 
     <div class="container mx-auto px-6 relative z-10">
       <div class="flex flex-col items-center text-center">
-        <span
-          class="px-4 py-1 rounded-full border border-[#D4AF37]/30 text-[#D4AF37] text-xs font-bold tracking-[0.3em] uppercase mb-6"
-        >
+        <span class="px-4 py-1 rounded-full border border-[#D4AF37]/30 text-[#D4AF37] text-xs font-bold tracking-[0.3em] uppercase mb-6">
           Somos el Ahora
         </span>
         <h1 class="text-6xl md:text-8xl font-black text-white mb-4 tracking-tighter">
-          JEMS <span
-            class="text-transparent bg-clip-text bg-gradient-to-r from-[#D4AF37] to-amber-200 italic font-light"
-            >Youth</span
-          >
+          JEMS{" "}
+          <span class="text-transparent bg-clip-text bg-gradient-to-r from-[#D4AF37] to-amber-200 italic font-light">
+            Youth
+          </span>
         </h1>
         <p class="max-w-2xl text-slate-400 text-lg md:text-xl font-light leading-relaxed">
           Una generación que no se avergüenza del Evangelio. Formando líderes con identidad, propósito y fuego en el
@@ -335,9 +382,7 @@ ranking.sort((a, b) => sumarPuntos(b.puntos) - sumarPuntos(a.puntos) || a.nombre
           class="group mt-10 inline-flex items-center gap-3 px-6 md:px-8 py-3 md:py-4 rounded-full bg-gradient-to-r from-[#D4AF37] to-amber-200 text-[#0c121e] font-black uppercase tracking-[0.2em] text-xs md:text-sm shadow-[0_0_40px_-10px_rgba(212,175,55,0.6)] hover:shadow-[0_0_60px_-10px_rgba(212,175,55,0.9)] hover:scale-105 transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0c121e]"
         >
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-4 h-4 md:w-5 md:h-5">
-            <path
-              d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-2.885a.563.563 0 00-.586 0L6.982 20.54a.562.562 0 01-.84-.61l1.285-5.386a.562.563 0 00-.182-.557l-4.204-3.602a.563.563 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z"
-            ></path>
+            <path d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-2.885a.563.563 0 00-.586 0L6.982 20.54a.562.562 0 01-.84-.61l1.285-5.386a.562.563 0 00-.182-.557l-4.204-3.602a.563.563 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z"></path>
           </svg>
           <span>Ver Ranking de Puntos</span>
           <svg
@@ -361,10 +406,7 @@ ranking.sort((a, b) => sumarPuntos(b.puntos) - sumarPuntos(a.puntos) || a.nombre
         <div class="flex flex-col lg:flex-row items-center gap-12 relative z-10">
           <div class="w-full lg:w-1/2">
             <div class="relative group">
-              <div
-                class="absolute -inset-1 bg-gradient-to-r from-[#D4AF37] to-purple-600 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000"
-              >
-              </div>
+              <div class="absolute -inset-1 bg-gradient-to-r from-[#D4AF37] to-purple-600 rounded-2xl blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
               <Image
                 src={fotoPastoresJovenes}
                 alt="Pastores de Jóvenes"
@@ -380,14 +422,12 @@ ranking.sort((a, b) => sumarPuntos(b.puntos) - sumarPuntos(a.puntos) || a.nombre
               visión fresca, combinando la profundidad de la Palabra con la relevancia que demanda esta generación.
             </p>
             <div class="flex gap-4">
-              {
-                actividades.map((act) => (
-                  <div class="flex flex-col">
-                    <span class={`w-12 h-1 ${act.color} mb-2`} />
-                    <span class="text-white text-xs font-bold uppercase tracking-tighter">{act.etiqueta}</span>
-                  </div>
-                ))
-              }
+              {actividades.map((act) => (
+                <div class="flex flex-col">
+                  <span class={`w-12 h-1 ${act.color} mb-2`} />
+                  <span class="text-white text-xs font-bold uppercase tracking-tighter">{act.etiqueta}</span>
+                </div>
+              ))}
             </div>
           </div>
         </div>
@@ -415,9 +455,7 @@ ranking.sort((a, b) => sumarPuntos(b.puntos) - sumarPuntos(a.puntos) || a.nombre
               <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
             </svg>
           </button>
-          <div
-            class="rounded-3xl overflow-hidden bg-[#0c121e] border-2 border-[#D4AF37]/40 shadow-[0_0_80px_-10px_rgba(212,175,55,0.5)]"
-          >
+          <div class="rounded-3xl overflow-hidden bg-[#0c121e] border-2 border-[#D4AF37]/40 shadow-[0_0_80px_-10px_rgba(212,175,55,0.5)]">
             <img id="foto-modal-img" src="" alt="" class="block w-full h-auto max-h-[75vh] object-cover" />
             <div class="px-5 py-4 bg-gradient-to-t from-[#0c121e] to-[#101829] border-t border-white/5">
               <p id="foto-modal-nombre" class="text-white font-black italic text-xl md:text-2xl text-center"></p>
@@ -448,9 +486,7 @@ ranking.sort((a, b) => sumarPuntos(b.puntos) - sumarPuntos(a.puntos) || a.nombre
               <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"></path>
             </svg>
           </button>
-          <div
-            class="rounded-3xl overflow-hidden bg-[#0c121e] border-2 border-[#D4AF37]/40 shadow-[0_0_80px_-10px_rgba(212,175,55,0.5)]"
-          >
+          <div class="rounded-3xl overflow-hidden bg-[#0c121e] border-2 border-[#D4AF37]/40 shadow-[0_0_80px_-10px_rgba(212,175,55,0.5)]">
             <div id="desglose-modal-foto-wrap" class="relative bg-[#101829]">
               <img id="desglose-modal-img" src="" alt="" class="block w-full h-60 md:h-72 object-cover" />
               <div
@@ -463,8 +499,7 @@ ranking.sort((a, b) => sumarPuntos(b.puntos) - sumarPuntos(a.puntos) || a.nombre
               <p
                 id="desglose-modal-nombre"
                 class="absolute bottom-3 left-0 right-0 text-center text-white font-black italic text-2xl md:text-3xl px-4"
-              >
-              </p>
+              ></p>
             </div>
             <div class="p-5 md:p-6 bg-[#0c121e] border-t border-white/5">
               <div class="flex items-center justify-between mb-4">
@@ -472,15 +507,16 @@ ranking.sort((a, b) => sumarPuntos(b.puntos) - sumarPuntos(a.puntos) || a.nombre
                   Desglose de Puntos
                 </span>
                 <div class="flex items-baseline gap-1.5">
-                  <span id="desglose-modal-total" class="text-2xl md:text-3xl font-black text-[#D4AF37]"> </span>
+                  <span id="desglose-modal-total" class="text-2xl md:text-3xl font-black text-[#D4AF37]">
+                    {" "}
+                  </span>
                   <span class="text-[10px] uppercase tracking-widest text-white/40">pts</span>
                 </div>
               </div>
               <ul
                 id="desglose-modal-lista"
                 class="divide-y divide-white/5 border-t border-white/5 max-h-[40vh] md:max-h-[45vh] overflow-y-auto"
-              >
-              </ul>
+              ></ul>
             </div>
           </div>
         </div>
@@ -749,9 +785,7 @@ ranking.sort((a, b) => sumarPuntos(b.puntos) - sumarPuntos(a.puntos) || a.nombre
               alt="Evento Joven"
               class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
             />
-            <div
-              class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8"
-            >
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
               <p class="text-white font-bold italic text-xl">Cena Navideña</p>
             </div>
           </div>
@@ -762,9 +796,7 @@ ranking.sort((a, b) => sumarPuntos(b.puntos) - sumarPuntos(a.puntos) || a.nombre
               alt="Alabanza"
               class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
             />
-            <div
-              class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8"
-            >
+            <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-8">
               <p class="text-white font-bold italic text-xl">Fogatas</p>
             </div>
           </div>
@@ -791,9 +823,7 @@ ranking.sort((a, b) => sumarPuntos(b.puntos) - sumarPuntos(a.puntos) || a.nombre
               alt="Comunidad"
               class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
             />
-            <div
-              class="absolute inset-0 flex items-center justify-center bg-black/40 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-all"
-            >
+            <div class="absolute inset-0 flex items-center justify-center bg-black/40 backdrop-blur-sm opacity-0 group-hover:opacity-100 transition-all">
               <span class="text-white font-serif italic text-3xl">#SomosJEMSYouth</span>
             </div>
           </div>
@@ -851,16 +881,11 @@ ranking.sort((a, b) => sumarPuntos(b.puntos) - sumarPuntos(a.puntos) || a.nombre
     </section>
 
     <section id="ranking-puntos" class="py-24 bg-[#0c121e] relative overflow-hidden scroll-mt-24">
-      <div
-        class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-[#D4AF37]/5 rounded-full blur-[140px]"
-      >
-      </div>
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-[#D4AF37]/5 rounded-full blur-[140px]"></div>
 
       <div class="container mx-auto px-6 relative z-10">
         <div class="text-center max-w-3xl mx-auto mb-16">
-          <span
-            class="px-4 py-1 rounded-full border border-[#D4AF37]/30 text-[#D4AF37] text-xs font-bold tracking-[0.3em] uppercase mb-6 inline-block"
-          >
+          <span class="px-4 py-1 rounded-full border border-[#D4AF37]/30 text-[#D4AF37] text-xs font-bold tracking-[0.3em] uppercase mb-6 inline-block">
             Ranking de Puntos
           </span>
           <h2 class="text-4xl md:text-5xl font-bold text-white mb-6 italic leading-tight">
@@ -883,7 +908,9 @@ ranking.sort((a, b) => sumarPuntos(b.puntos) - sumarPuntos(a.puntos) || a.nombre
             >
               <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5"></path>
             </svg>
-            <span class="text-slate-300"><span class="text-white font-bold">Asistencia</span></span>
+            <span class="text-slate-300">
+              <span class="text-white font-bold">Asistencia</span>
+            </span>
           </div>
           <div class="flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10">
             <svg
@@ -894,7 +921,9 @@ ranking.sort((a, b) => sumarPuntos(b.puntos) - sumarPuntos(a.puntos) || a.nombre
             >
               <circle cx="12" cy="12" r="6"></circle>
             </svg>
-            <span class="text-slate-300"><span class="text-white font-bold">Participación</span></span>
+            <span class="text-slate-300">
+              <span class="text-white font-bold">Participación</span>
+            </span>
           </div>
           <div class="flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10">
             <svg
@@ -903,152 +932,63 @@ ranking.sort((a, b) => sumarPuntos(b.puntos) - sumarPuntos(a.puntos) || a.nombre
               fill="currentColor"
               class="w-4 h-4 text-amber-300"
             >
-              <path
-                d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-2.885a.563.563 0 00-.586 0L6.982 20.54a.562.562 0 01-.84-.61l1.285-5.386a.562.563 0 00-.182-.557l-4.204-3.602a.563.563 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z"
-              ></path>
+              <path d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-2.885a.563.563 0 00-.586 0L6.982 20.54a.562.562 0 01-.84-.61l1.285-5.386a.562.563 0 00-.182-.557l-4.204-3.602a.563.563 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z"></path>
             </svg>
-            <span class="text-slate-300"><span class="text-white font-bold">Ganador</span></span>
+            <span class="text-slate-300">
+              <span class="text-white font-bold">Ganador</span>
+            </span>
           </div>
         </div>
 
         <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-5 md:gap-6 items-end mb-16">
-          {
-            ranking.slice(0, 3).map((joven, idx) => {
-              const podiumOrder = ["md:order-2", "md:order-1", "md:order-3"];
-              const medals = [
-                {
-                  label: "1º Lugar",
-                  color: "from-[#D4AF37] to-amber-200",
-                  text: "text-[#D4AF37]",
-                  ring: "border-[#D4AF37]/50",
-                  shadow: "shadow-[0_0_50px_-15px_rgba(212,175,55,0.5)]",
-                  isFirst: true,
-                },
-                {
-                  label: "2º Lugar",
-                  color: "from-slate-200 to-slate-400",
-                  text: "text-slate-200",
-                  ring: "border-slate-300/40",
-                  shadow: "shadow-[0_0_30px_-15px_rgba(226,232,240,0.3)]",
-                  isFirst: false,
-                },
-                {
-                  label: "3º Lugar",
-                  color: "from-amber-600 to-amber-800",
-                  text: "text-amber-500",
-                  ring: "border-amber-600/40",
-                  shadow: "shadow-[0_0_30px_-15px_rgba(217,119,6,0.3)]",
-                  isFirst: false,
-                },
-              ];
-              const medal = medals[idx];
-              return (
+          {ranking.slice(0, 3).map((joven, idx) => {
+            const podiumOrder = ["md:order-2", "md:order-1", "md:order-3"];
+            const medals = [
+              {
+                label: "1º Lugar",
+                color: "from-[#D4AF37] to-amber-200",
+                text: "text-[#D4AF37]",
+                ring: "border-[#D4AF37]/50",
+                shadow: "shadow-[0_0_50px_-15px_rgba(212,175,55,0.5)]",
+                isFirst: true,
+              },
+              {
+                label: "2º Lugar",
+                color: "from-slate-200 to-slate-400",
+                text: "text-slate-200",
+                ring: "border-slate-300/40",
+                shadow: "shadow-[0_0_30px_-15px_rgba(226,232,240,0.3)]",
+                isFirst: false,
+              },
+              {
+                label: "3º Lugar",
+                color: "from-amber-600 to-amber-800",
+                text: "text-amber-500",
+                ring: "border-amber-600/40",
+                shadow: "shadow-[0_0_30px_-15px_rgba(217,119,6,0.3)]",
+                isFirst: false,
+              },
+            ];
+            const medal = medals[idx];
+            return (
+              <div
+                class={`relative rounded-3xl p-[2px] bg-gradient-to-br ${medal.color} ${medal.shadow} ${podiumOrder[idx]} ${medal.isFirst ? "md:scale-105 md:-translate-y-3" : ""}`}
+              >
                 <div
-                  class={`relative rounded-3xl p-[2px] bg-gradient-to-br ${medal.color} ${medal.shadow} ${podiumOrder[idx]} ${medal.isFirst ? "md:scale-105 md:-translate-y-3" : ""}`}
+                  class={`rounded-3xl bg-[#0c121e] flex flex-col items-center justify-center p-6 md:p-8 ${medal.ring} border-2`}
                 >
-                  <div
-                    class={`rounded-3xl bg-[#0c121e] flex flex-col items-center justify-center p-6 md:p-8 ${medal.ring} border-2`}
-                  >
-                    <div
-                      class={`text-[10px] md:text-xs font-bold uppercase tracking-[0.3em] mb-4 md:mb-5 ${medal.text}`}
-                    >
-                      {medal.label}
-                    </div>
-                    <button
-                      type="button"
-                      class={`w-28 h-28 md:w-36 md:h-36 rounded-full bg-gradient-to-br ${medal.color} p-[3px] mb-5 md:mb-6 shadow-xl border-0 cursor-pointer disabled:cursor-default disabled:opacity-60 transition-transform hover:scale-105 hover:shadow-2xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0c121e] group ${
-                        fotosJovenes[joven.nombre] ? "" : "pointer-events-none"
-                      }`}
-                      data-foto-nombre={joven.nombre}
-                      data-foto-src={urlsJovenesFull[joven.nombre] || ""}
-                      aria-label={fotosJovenes[joven.nombre] ? `Ver foto de ${joven.nombre}` : joven.nombre}
-                      disabled={!fotosJovenes[joven.nombre]}
-                    >
-                      <div class="w-full h-full rounded-full overflow-hidden bg-[#0c121e] flex items-center justify-center relative">
-                        {fotosJovenes[joven.nombre] ? (
-                          <>
-                            <Image
-                              src={fotosJovenes[joven.nombre]}
-                              alt={joven.nombre}
-                              width={288}
-                              height={288}
-                              class="w-full h-full object-cover"
-                            />
-                            <div class="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors flex items-center justify-center">
-                              <svg
-                                xmlns="http://www.w3.org/2000/svg"
-                                fill="none"
-                                viewBox="0 0 24 24"
-                                stroke-width="2"
-                                stroke="currentColor"
-                                class="w-8 h-8 md:w-10 md:h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity"
-                              >
-                                <path
-                                  stroke-linecap="round"
-                                  stroke-linejoin="round"
-                                  d="M3.75 3.75v4.5m0-4.5h4.5m-4.5 0L9 9M3.75 20.25v-4.5m0 4.5h4.5m-4.5 0L9 15M20.25 3.75h-4.5m4.5 0v4.5m0-4.5L15 9m5.25 11.25h-4.5m4.5 0v-4.5m0 4.5L15 15"
-                                />
-                              </svg>
-                            </div>
-                          </>
-                        ) : (
-                          <span class={`text-3xl md:text-4xl font-black ${medal.text}`}>{iniciales(joven.nombre)}</span>
-                        )}
-                      </div>
-                    </button>
-                    <h3 class="text-2xl md:text-3xl font-black text-white italic mb-2 text-center break-words max-w-full">
-                      {joven.nombre}
-                    </h3>
-                    <div class={`text-4xl md:text-5xl font-black ${medal.text}`}>{sumarPuntos(joven.puntos)}</div>
-                    <div class="text-[10px] md:text-xs uppercase tracking-widest text-white/40 mt-1">puntos</div>
+                  <div class={`text-[10px] md:text-xs font-bold uppercase tracking-[0.3em] mb-4 md:mb-5 ${medal.text}`}>
+                    {medal.label}
                   </div>
-                </div>
-              );
-            })
-          }
-        </div>
-
-        <div class="bg-[#101829] rounded-3xl border border-white/5 overflow-hidden">
-          <div class="px-4 md:px-6 py-4 border-b border-white/5 flex items-center justify-between">
-            <h3 class="text-white font-bold italic text-lg">Tabla General</h3>
-            <span class="text-xs text-white/40 uppercase tracking-widest">{ranking.length} jóvenes</span>
-          </div>
-          <div class="divide-y divide-white/5">
-            {
-              ranking.map((joven, idx) => (
-                <div
-                  class="flex items-center gap-3 md:gap-4 px-4 md:px-6 py-4 hover:bg-white/[0.03] transition-colors cursor-pointer focus:outline-none focus-visible:bg-white/[0.04]"
-                  role="button"
-                  tabindex="0"
-                  data-row-nombre={joven.nombre}
-                  data-row-src={urlsJovenesFull[joven.nombre] || ""}
-                  data-row-total={sumarPuntos(joven.puntos)}
-                  data-row-puntos={JSON.stringify(joven.puntos)}
-                >
-                  <div
-                    class={`w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center font-black text-sm md:text-base shrink-0 ${
-                      idx === 0
-                        ? "bg-[#D4AF37] text-[#0c121e]"
-                        : idx === 1
-                          ? "bg-slate-300 text-[#0c121e]"
-                          : idx === 2
-                            ? "bg-amber-700 text-white"
-                            : "bg-white/5 text-white/60"
+                  <button
+                    type="button"
+                    class={`w-28 h-28 md:w-36 md:h-36 rounded-full bg-gradient-to-br ${medal.color} p-[3px] mb-5 md:mb-6 shadow-xl border-0 cursor-pointer disabled:cursor-default disabled:opacity-60 transition-transform hover:scale-105 hover:shadow-2xl focus:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0c121e] group ${
+                      fotosJovenes[joven.nombre] ? "" : "pointer-events-none"
                     }`}
-                  >
-                    {idx + 1}
-                  </div>
-                  <div
-                    class={`shrink-0 w-12 h-12 md:w-14 md:h-14 rounded-full p-[2px] border-0 group ${
-                      idx < 3
-                        ? "bg-gradient-to-br " +
-                          (idx === 0
-                            ? "from-[#D4AF37] to-amber-200"
-                            : idx === 1
-                              ? "from-slate-200 to-slate-400"
-                              : "from-amber-600 to-amber-800")
-                        : "bg-white/10"
-                    }`}
+                    data-foto-nombre={joven.nombre}
+                    data-foto-src={urlsJovenesFull[joven.nombre] || ""}
+                    aria-label={fotosJovenes[joven.nombre] ? `Ver foto de ${joven.nombre}` : joven.nombre}
+                    disabled={!fotosJovenes[joven.nombre]}
                   >
                     <div class="w-full h-full rounded-full overflow-hidden bg-[#0c121e] flex items-center justify-center relative">
                       {fotosJovenes[joven.nombre] ? (
@@ -1056,18 +996,18 @@ ranking.sort((a, b) => sumarPuntos(b.puntos) - sumarPuntos(a.puntos) || a.nombre
                           <Image
                             src={fotosJovenes[joven.nombre]}
                             alt={joven.nombre}
-                            width={112}
-                            height={112}
+                            width={288}
+                            height={288}
                             class="w-full h-full object-cover"
                           />
-                          <div class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-colors flex items-center justify-center">
+                          <div class="absolute inset-0 bg-black/0 group-hover:bg-black/30 transition-colors flex items-center justify-center">
                             <svg
                               xmlns="http://www.w3.org/2000/svg"
                               fill="none"
                               viewBox="0 0 24 24"
-                              stroke-width="2.5"
+                              stroke-width="2"
                               stroke="currentColor"
-                              class="w-4 h-4 md:w-5 md:h-5 text-white opacity-0 group-hover:opacity-100 transition-opacity"
+                              class="w-8 h-8 md:w-10 md:h-10 text-white opacity-0 group-hover:opacity-100 transition-opacity"
                             >
                               <path
                                 stroke-linecap="round"
@@ -1078,90 +1018,164 @@ ranking.sort((a, b) => sumarPuntos(b.puntos) - sumarPuntos(a.puntos) || a.nombre
                           </div>
                         </>
                       ) : (
-                        <span class={`text-xs md:text-sm font-black ${idx < 3 ? "text-[#D4AF37]" : "text-white/60"}`}>
-                          {iniciales(joven.nombre)}
-                        </span>
+                        <span class={`text-3xl md:text-4xl font-black ${medal.text}`}>{iniciales(joven.nombre)}</span>
                       )}
                     </div>
-                  </div>
-                  <div class="flex-1 min-w-0">
-                    <div class="text-white font-semibold italic truncate">{joven.nombre}</div>
-                    <div class="flex flex-wrap gap-1.5 mt-1">
-                      {flagsDePuntos(joven.puntos).asistencia && (
-                        <span class="inline-flex items-center gap-1 text-[10px] uppercase tracking-wider text-[#D4AF37] bg-[#D4AF37]/10 px-2 py-0.5 rounded-full">
+                  </button>
+                  <h3 class="text-2xl md:text-3xl font-black text-white italic mb-2 text-center break-words max-w-full">
+                    {joven.nombre}
+                  </h3>
+                  <div class={`text-4xl md:text-5xl font-black ${medal.text}`}>{sumarPuntos(joven.puntos)}</div>
+                  <div class="text-[10px] md:text-xs uppercase tracking-widest text-white/40 mt-1">puntos</div>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+
+        <div class="bg-[#101829] rounded-3xl border border-white/5 overflow-hidden">
+          <div class="px-4 md:px-6 py-4 border-b border-white/5 flex items-center justify-between">
+            <h3 class="text-white font-bold italic text-lg">Tabla General</h3>
+            <span class="text-xs text-white/40 uppercase tracking-widest">{ranking.length} jóvenes</span>
+          </div>
+          <div class="divide-y divide-white/5">
+            {ranking.map((joven, idx) => (
+              <div
+                class="flex items-center gap-3 md:gap-4 px-4 md:px-6 py-4 hover:bg-white/[0.03] transition-colors cursor-pointer focus:outline-none focus-visible:bg-white/[0.04]"
+                role="button"
+                tabindex="0"
+                data-row-nombre={joven.nombre}
+                data-row-src={urlsJovenesFull[joven.nombre] || ""}
+                data-row-total={sumarPuntos(joven.puntos)}
+                data-row-puntos={JSON.stringify(joven.puntos)}
+              >
+                <div
+                  class={`w-12 h-12 md:w-14 md:h-14 rounded-xl flex items-center justify-center font-black text-sm md:text-base shrink-0 ${
+                    idx === 0
+                      ? "bg-[#D4AF37] text-[#0c121e]"
+                      : idx === 1
+                        ? "bg-slate-300 text-[#0c121e]"
+                        : idx === 2
+                          ? "bg-amber-700 text-white"
+                          : "bg-white/5 text-white/60"
+                  }`}
+                >
+                  {idx + 1}
+                </div>
+                <div
+                  class={`shrink-0 w-12 h-12 md:w-14 md:h-14 rounded-full p-[2px] border-0 group ${
+                    idx < 3
+                      ? "bg-gradient-to-br " +
+                        (idx === 0
+                          ? "from-[#D4AF37] to-amber-200"
+                          : idx === 1
+                            ? "from-slate-200 to-slate-400"
+                            : "from-amber-600 to-amber-800")
+                      : "bg-white/10"
+                  }`}
+                >
+                  <div class="w-full h-full rounded-full overflow-hidden bg-[#0c121e] flex items-center justify-center relative">
+                    {fotosJovenes[joven.nombre] ? (
+                      <>
+                        <Image
+                          src={fotosJovenes[joven.nombre]}
+                          alt={joven.nombre}
+                          width={112}
+                          height={112}
+                          class="w-full h-full object-cover"
+                        />
+                        <div class="absolute inset-0 bg-black/0 group-hover:bg-black/40 transition-colors flex items-center justify-center">
                           <svg
                             xmlns="http://www.w3.org/2000/svg"
                             fill="none"
                             viewBox="0 0 24 24"
-                            stroke-width="3"
+                            stroke-width="2.5"
                             stroke="currentColor"
-                            class="w-2.5 h-2.5"
+                            class="w-4 h-4 md:w-5 md:h-5 text-white opacity-0 group-hover:opacity-100 transition-opacity"
                           >
-                            <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                            <path
+                              stroke-linecap="round"
+                              stroke-linejoin="round"
+                              d="M3.75 3.75v4.5m0-4.5h4.5m-4.5 0L9 9M3.75 20.25v-4.5m0 4.5h4.5m-4.5 0L9 15M20.25 3.75h-4.5m4.5 0v4.5m0-4.5L15 9m5.25 11.25h-4.5m4.5 0v-4.5m0 4.5L15 15"
+                            />
                           </svg>
-                          <span class="hidden sm:inline">Asistencia</span>
-                        </span>
-                      )}
-                      {flagsDePuntos(joven.puntos).participacion && (
-                        <span class="inline-flex items-center gap-1 text-[10px] uppercase tracking-wider text-purple-300 bg-purple-400/10 px-2 py-0.5 rounded-full">
-                          <svg
-                            xmlns="http://www.w3.org/2000/svg"
-                            viewBox="0 0 24 24"
-                            fill="currentColor"
-                            class="w-2 h-2"
-                          >
-                            <circle cx="12" cy="12" r="6" />
-                          </svg>
-                          <span class="hidden sm:inline">Participación</span>
-                        </span>
-                      )}
-                      {flagsDePuntos(joven.puntos).ganador && (
-                        <span class="inline-flex items-center gap-1 text-[10px] uppercase tracking-wider text-amber-200 bg-amber-400/15 border border-amber-400/30 px-2 py-0.5 rounded-full">
-                          <svg
-                            xmlns="http://www.w3.org/2000/svg"
-                            viewBox="0 0 24 24"
-                            fill="currentColor"
-                            class="w-2.5 h-2.5"
-                          >
-                            <path d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-2.885a.563.563 0 00-.586 0L6.982 20.54a.562.562 0 01-.84-.61l1.285-5.386a.562.563 0 00-.182-.557l-4.204-3.602a.563.563 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z" />
-                          </svg>
-                          <span class="hidden sm:inline">Ganador</span>
-                        </span>
-                      )}
-                    </div>
+                        </div>
+                      </>
+                    ) : (
+                      <span class={`text-xs md:text-sm font-black ${idx < 3 ? "text-[#D4AF37]" : "text-white/60"}`}>
+                        {iniciales(joven.nombre)}
+                      </span>
+                    )}
                   </div>
-                  <div class="text-right shrink-0">
-                    <div class={`text-xl md:text-2xl font-black ${idx < 3 ? "text-[#D4AF37]" : "text-white"}`}>
-                      {sumarPuntos(joven.puntos)}
-                    </div>
-                    <div class="text-[10px] uppercase tracking-widest text-white/40">puntos</div>
-                  </div>
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    fill="none"
-                    viewBox="0 0 24 24"
-                    stroke-width="2"
-                    stroke="currentColor"
-                    class="w-4 h-4 md:w-5 md:h-5 text-white/30 group-hover:text-[#D4AF37] transition-colors shrink-0"
-                  >
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
-                  </svg>
                 </div>
-              ))
-            }
+                <div class="flex-1 min-w-0">
+                  <div class="text-white font-semibold italic truncate">{joven.nombre}</div>
+                  <div class="flex flex-wrap gap-1.5 mt-1">
+                    {flagsDePuntos(joven.puntos).asistencia && (
+                      <span class="inline-flex items-center gap-1 text-[10px] uppercase tracking-wider text-[#D4AF37] bg-[#D4AF37]/10 px-2 py-0.5 rounded-full">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          fill="none"
+                          viewBox="0 0 24 24"
+                          stroke-width="3"
+                          stroke="currentColor"
+                          class="w-2.5 h-2.5"
+                        >
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 12.75l6 6 9-13.5" />
+                        </svg>
+                        <span class="hidden sm:inline">Asistencia</span>
+                      </span>
+                    )}
+                    {flagsDePuntos(joven.puntos).participacion && (
+                      <span class="inline-flex items-center gap-1 text-[10px] uppercase tracking-wider text-purple-300 bg-purple-400/10 px-2 py-0.5 rounded-full">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" class="w-2 h-2">
+                          <circle cx="12" cy="12" r="6" />
+                        </svg>
+                        <span class="hidden sm:inline">Participación</span>
+                      </span>
+                    )}
+                    {flagsDePuntos(joven.puntos).ganador && (
+                      <span class="inline-flex items-center gap-1 text-[10px] uppercase tracking-wider text-amber-200 bg-amber-400/15 border border-amber-400/30 px-2 py-0.5 rounded-full">
+                        <svg
+                          xmlns="http://www.w3.org/2000/svg"
+                          viewBox="0 0 24 24"
+                          fill="currentColor"
+                          class="w-2.5 h-2.5"
+                        >
+                          <path d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-2.885a.563.563 0 00-.586 0L6.982 20.54a.562.562 0 01-.84-.61l1.285-5.386a.562.563 0 00-.182-.557l-4.204-3.602a.563.563 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z" />
+                        </svg>
+                        <span class="hidden sm:inline">Ganador</span>
+                      </span>
+                    )}
+                  </div>
+                </div>
+                <div class="text-right shrink-0">
+                  <div class={`text-xl md:text-2xl font-black ${idx < 3 ? "text-[#D4AF37]" : "text-white"}`}>
+                    {sumarPuntos(joven.puntos)}
+                  </div>
+                  <div class="text-[10px] uppercase tracking-widest text-white/40">puntos</div>
+                </div>
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke-width="2"
+                  stroke="currentColor"
+                  class="w-4 h-4 md:w-5 md:h-5 text-white/30 group-hover:text-[#D4AF37] transition-colors shrink-0"
+                >
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+                </svg>
+              </div>
+            ))}
           </div>
         </div>
 
-        <div
-          class="relative mt-10 overflow-hidden rounded-3xl border border-[#D4AF37]/30 bg-gradient-to-br from-[#D4AF37]/10 via-[#101829] to-purple-600/10 p-6 md:p-10"
-        >
+        <div class="relative mt-10 overflow-hidden rounded-3xl border border-[#D4AF37]/30 bg-gradient-to-br from-[#D4AF37]/10 via-[#101829] to-purple-600/10 p-6 md:p-10">
           <div class="absolute -top-10 -right-10 w-48 h-48 bg-[#D4AF37]/20 rounded-full blur-3xl"></div>
           <div class="absolute -bottom-10 -left-10 w-48 h-48 bg-purple-600/20 rounded-full blur-3xl"></div>
 
           <div class="relative flex flex-col md:flex-row items-start md:items-center gap-6">
-            <div
-              class="shrink-0 w-16 h-16 md:w-20 md:h-20 rounded-2xl bg-gradient-to-br from-[#D4AF37] to-amber-200 flex items-center justify-center shadow-[0_0_40px_-10px_rgba(212,175,55,0.6)]"
-            >
+            <div class="shrink-0 w-16 h-16 md:w-20 md:h-20 rounded-2xl bg-gradient-to-br from-[#D4AF37] to-amber-200 flex items-center justify-center shadow-[0_0_40px_-10px_rgba(212,175,55,0.6)]">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"
@@ -1172,31 +1186,27 @@ ranking.sort((a, b) => sumarPuntos(b.puntos) - sumarPuntos(a.puntos) || a.nombre
                 stroke-linejoin="round"
                 class="w-8 h-8 md:w-10 md:h-10 text-[#0c121e]"
               >
-                <path
-                  d="M15.362 5.214A8.252 8.252 0 0112 21 8.25 8.25 0 016.038 7.048 8.287 8.287 0 009 9.6a8.983 8.983 0 013.361-6.867 8.21 8.21 0 003 2.48z"
-                ></path>
-                <path
-                  d="M12 18a3.75 3.75 0 00.495-7.467 5.99 5.99 0 00-1.925 3.546 5.974 5.974 0 01-2.133-1A3.75 3.75 0 0012 18z"
-                ></path>
+                <path d="M15.362 5.214A8.252 8.252 0 0112 21 8.25 8.25 0 016.038 7.048 8.287 8.287 0 009 9.6a8.983 8.983 0 013.361-6.867 8.21 8.21 0 003 2.48z"></path>
+                <path d="M12 18a3.75 3.75 0 00.495-7.467 5.99 5.99 0 00-1.925 3.546 5.974 5.974 0 01-2.133-1A3.75 3.75 0 0012 18z"></path>
               </svg>
             </div>
 
             <div class="flex-1">
-              <div
-                class="inline-block px-3 py-1 mb-3 rounded-full bg-[#D4AF37]/20 border border-[#D4AF37]/30 text-[#D4AF37] text-[10px] md:text-xs font-bold tracking-[0.3em] uppercase"
-              >
+              <div class="inline-block px-3 py-1 mb-3 rounded-full bg-[#D4AF37]/20 border border-[#D4AF37]/30 text-[#D4AF37] text-[10px] md:text-xs font-bold tracking-[0.3em] uppercase">
                 ¡Hey, joven!
               </div>
               <h3 class="text-2xl md:text-3xl font-black text-white italic mb-3 leading-tight">
-                Cada asistencia <span class="text-[#D4AF37]">suma</span>. Cada punto <span class="text-[#D4AF37]"
-                  >cuenta</span
-                >.
+                Cada asistencia <span class="text-[#D4AF37]">suma</span>. Cada punto{" "}
+                <span class="text-[#D4AF37]">cuenta</span>.
               </h3>
               <p class="text-slate-300 text-base md:text-lg leading-relaxed font-light">
-                Recuerda: <span class="text-white font-semibold"
-                  >cada asistencia a las actividades de la iglesia vale 10 puntos</span
-                > — servicio dominical, doctrina, culto de oración y servicio juvenil los sábados. ¡Todo suma! Tu fidelidad
-                tiene recompensa, y Dios honra tu constancia. Sigue presentándote, sigue creciendo, sigue siendo luz.
+                Recuerda:{" "}
+                <span class="text-white font-semibold">
+                  cada asistencia a las actividades de la iglesia vale 10 puntos
+                </span>{" "}
+                — servicio dominical, doctrina, culto de oración y servicio juvenil los sábados. ¡Todo suma! Tu
+                fidelidad tiene recompensa, y Dios honra tu constancia. Sigue presentándote, sigue creciendo, sigue
+                siendo luz.
               </p>
             </div>
           </div>
