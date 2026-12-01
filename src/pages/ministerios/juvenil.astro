@@ -1,5 +1,6 @@
 ---
-import { Image, getImage, type ImageMetadata } from "astro:assets";
+import type { ImageMetadata } from "astro";
+import { Image, getImage } from "astro:assets";
 import Footer from "../../components/Footer.astro";
 import Header from "../../components/Header.astro";
 import Layout from "../../layouts/Layout.astro";
@@ -237,6 +238,7 @@ const ranking: Joven[] = [
       { motivo: "Rally JEMS", puntos: 360, fecha: "Sábado 14 Nov." },
       { motivo: "Pistas Rancho FLorida", puntos: 140, fecha: "Sábado 14 Nov." },
       { motivo: "Rally: Joven Revelación", puntos: 50, fecha: "Sábado 14 Nov." },
+      { motivo: "Puntualidad Sábado", puntos: 25, fecha: "Sábado 28 Nov." },
     ],
   },
   {
@@ -280,7 +282,7 @@ const ranking: Joven[] = [
   },
   {
     nombre: "Naya",
-    etiquetas: { asistencia: false, participacion: false, ganador: false },
+    etiquetas: { asistencia: false, participacion: true, ganador: false },
     puntos: [
       { motivo: "Asistencia", puntos: 30, fecha: "Domingo 13 Sept." },
       { motivo: "Ganador", puntos: 25, fecha: "Domingo 13 Sept." },
@@ -289,6 +291,7 @@ const ranking: Joven[] = [
       { motivo: "Servicio Dominical", puntos: 10, fecha: "Sábado 18 Oct." },
       { motivo: "Camp. Nocturno: Sabueso, Cazador y Malechor", puntos: 50, fecha: "Viernes 13 Nov." },
       { motivo: "Rally JEMS", puntos: 360, fecha: "Sábado 14 Nov." },
+      { motivo: "Juegos (tickets) JEMS", puntos: 200, fecha: "Sábado 28 Nov." },
     ],
   },
   {
@@ -306,18 +309,19 @@ const ranking: Joven[] = [
   },
   {
     nombre: "Nayi",
-    etiquetas: { asistencia: false, participacion: false, ganador: false },
+    etiquetas: { asistencia: false, participacion: true, ganador: false },
     puntos: [
       { motivo: "Asistencia Dominical", puntos: 10, fecha: "Domingo 13 Sept." },
       { motivo: "Asistencia Servicio", puntos: 10, fecha: "Domingo 04 Oct." },
       { motivo: "Participación", puntos: 10, fecha: "Sábado 31 Oct." },
       { motivo: "Camp. Nocturno: El Lobo", puntos: 50, fecha: "Viernes 13 Nov." },
       { motivo: "Rally JEMS", puntos: 507, fecha: "Sábado 14 Nov." },
+      { motivo: "Juegos (tickets) JEMS", puntos: 100, fecha: "Sábado 28 Nov." },
     ],
   },
   {
     nombre: "Reyber",
-    etiquetas: { asistencia: false, participacion: false, ganador: false },
+    etiquetas: { asistencia: false, participacion: true, ganador: false },
     puntos: [
       { motivo: "Asistencia", puntos: 30, fecha: "Domingo 13 Sept." },
       { motivo: "Participación", puntos: 5, fecha: "Domingo 13 Sept." },
@@ -332,6 +336,8 @@ const ranking: Joven[] = [
       { motivo: "Camp. Nocturno: Sabueso, Cazador y Malechor", puntos: 50, fecha: "Viernes 13 Nov." },
       { motivo: "Rally JEMS", puntos: 507, fecha: "Sábado 14 Nov." },
       { motivo: "Pistas Rancho FLorida", puntos: 140, fecha: "Sábado 14 Nov." },
+      { motivo: "Participacion Culto Juvenil", puntos: 30, fecha: "Sábado 28 Nov." },
+      { motivo: "Juegos (tickets) JEMS", puntos: 50, fecha: "Sábado 28 Nov." },
     ],
   },
   {
@@ -346,7 +352,7 @@ const ranking: Joven[] = [
   },
   {
     nombre: "Richelis",
-    etiquetas: { asistencia: false, participacion: false, ganador: false },
+    etiquetas: { asistencia: false, participacion: true, ganador: false },
     puntos: [
       { motivo: "Asistencia", puntos: 20, fecha: "Domingo 13 Sept." },
       { motivo: "Participación", puntos: 5, fecha: "Domingo 13 Sept." },
@@ -356,6 +362,8 @@ const ranking: Joven[] = [
       { motivo: "Participación", puntos: 10, fecha: "Sábado 31 Oct." },
       { motivo: "Rally JEMS", puntos: 507, fecha: "Sábado 14 Nov." },
       { motivo: "Pistas Rancho FLorida", puntos: 140, fecha: "Sábado 14 Nov." },
+      { motivo: "Participacion Culto Juvenil", puntos: 30, fecha: "Sábado 28 Nov." },
+      { motivo: "Juegos (tickets) JEMS", puntos: 50, fecha: "Sábado 28 Nov." },
     ],
   },
   {
@@ -442,7 +450,7 @@ const ranking: Joven[] = [
   },
   {
     nombre: "Nelanny",
-    etiquetas: { asistencia: false, participacion: false, ganador: false },
+    etiquetas: { asistencia: true, participacion: true, ganador: false },
     puntos: [
       { motivo: "Participación Cafe Juvenil", puntos: 10, fecha: "Sábado 17 Oct." },
       { motivo: "Participación", puntos: 10, fecha: "Sábado 31 Oct." },
@@ -451,6 +459,8 @@ const ranking: Joven[] = [
       { motivo: "Rally JEMS", puntos: 507, fecha: "Sábado 14 Nov." },
       { motivo: "Pistas Rancho FLorida", puntos: 70, fecha: "Sábado 14 Nov." },
       { motivo: "Rally: El carreador", puntos: 50, fecha: "Sábado 14 Nov." },
+      { motivo: "Puntualidad Sábado", puntos: 25, fecha: "Sábado 28 Nov." },
+      { motivo: "Juegos (tickets) JEMS", puntos: 200, fecha: "Sábado 28 Nov." },
     ],
   },
   {
@@ -465,10 +475,12 @@ const ranking: Joven[] = [
   },
   {
     nombre: "Edward (mefi)",
-    etiquetas: { asistencia: false, participacion: false, ganador: false },
+    etiquetas: { asistencia: true, participacion: true, ganador: true },
     puntos: [
       { motivo: "Camp. Nocturno: El Lobo", puntos: 50, fecha: "Viernes 13 Nov." },
       { motivo: "Rally JEMS", puntos: 507, fecha: "Sábado 14 Nov." },
+      { motivo: "Puntualidad Sábado", puntos: 25, fecha: "Sábado 28 Nov." },
+      { motivo: "Juegos (tickets) JEMS", puntos: 150, fecha: "Sábado 28 Nov." },
     ],
   },
 ];
