@@ -6,13 +6,17 @@ import Header from "../../components/Header.astro";
 import Layout from "../../layouts/Layout.astro";
 
 // Importa tus imágenes aquí
+import fotoAndrivet from "../../assets/images/jovenes/Andrivet.jpeg";
 import fotoAranza from "../../assets/images/jovenes/Aranza.jpg";
 import fotoCristian from "../../assets/images/jovenes/Cristian.jpg";
+import fotoEdward from "../../assets/images/jovenes/Edward (mefi).jpeg";
 import fotoEnio from "../../assets/images/jovenes/Enio.jpg";
 import fotoErika from "../../assets/images/jovenes/Erika.jpg";
 import fotoJonas from "../../assets/images/jovenes/Jonas.jpg";
 import fotoJonathan from "../../assets/images/jovenes/Jonathan.jpg";
+import fotoLuisFer from "../../assets/images/jovenes/LuisFer.jpeg";
 import fotoMariannys from "../../assets/images/jovenes/Mariannys.jpg";
+import fotoNelanny from "../../assets/images/jovenes/Nelanny.jpeg";
 import fotoNicol from "../../assets/images/jovenes/Nicol.jpg";
 import fotoReyber from "../../assets/images/jovenes/Reyber.jpg";
 import fotoReynaldo from "../../assets/images/jovenes/Reynaldo.jpg";
@@ -42,6 +46,7 @@ const actividades = [
 
 const fotosJovenes: Record<string, ImageMetadata> = {
   Aranza: fotoAranza,
+  Nelanny: fotoNelanny,
   Enio: fotoEnio,
   Erika: fotoErika,
   Jonas: fotoJonas,
@@ -56,6 +61,9 @@ const fotosJovenes: Record<string, ImageMetadata> = {
   Ysmael: fotoYsmael,
   Cristian: fotoCristian,
   Mariannys: fotoMariannys,
+  LuisFer: fotoLuisFer,
+  "Edward (mefi)": fotoEdward,
+  Andrivet: fotoAndrivet,
 };
 
 const iniciales = (nombre: string) =>
