@@ -8,7 +8,6 @@ import Layout from "../../layouts/Layout.astro";
 // Importa tus imágenes aquí
 import fotoAndrivet from "../../assets/images/jovenes/andrivet.jpeg";
 import fotoAranza from "../../assets/images/jovenes/Aranza.jpg";
-import fotoCristian from "../../assets/images/jovenes/Cristian.jpg";
 import fotoEdward from "../../assets/images/jovenes/Edward (mefi).jpeg";
 import fotoEnio from "../../assets/images/jovenes/Enio.jpg";
 import fotoErika from "../../assets/images/jovenes/Erika.jpg";
@@ -59,7 +58,6 @@ const fotosJovenes: Record<string, ImageMetadata> = {
   Sariel: fotoSariel,
   Victoria: fotoVictoria,
   Ysmael: fotoYsmael,
-  Cristian: fotoCristian,
   Mariannys: fotoMariannys,
   LuisFer: fotoLuisFer,
   "Edward (mefi)": fotoEdward,
@@ -155,11 +153,6 @@ const ranking: Joven[] = [
       { motivo: "Servicio Dominical", puntos: 10, fecha: "Sábado 18 Oct." },
       { motivo: "Participación", puntos: 10, fecha: "Sábado 31 Oct." },
     ],
-  },
-  {
-    nombre: "Cristian",
-    etiquetas: { asistencia: false, participacion: false, ganador: false },
-    puntos: [{ motivo: "Asistencia Sábado", puntos: 10, fecha: "Domingo 13 Sept." }],
   },
   {
     nombre: "David",
